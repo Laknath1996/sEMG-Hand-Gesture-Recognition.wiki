@@ -1,6 +1,6 @@
 # Real-Time Hand Gesture Recognition with Temporal Muscle Activation Maps
 
-![image](https://github.com/Laknath1996/Real-Time-Hand-Gesture-Recognition-with-TMA-Maps/figures/Amap_Final.pdf)
+![image](https://github.com/Laknath1996/Real-Time-Hand-Gesture-Recognition-with-TMA-Maps/tree/master/figures/Amap_Final.png)
 
 This repository containes the source code for the real-time hand gesture recognition algorithm based on Temporal Muscle Activation (TMA) maps of multi-channel surface electromyography (sEMG) signals, which was published in the ICASSP 2020 paper [Real-Time Hand Gesture Recognition Using Temporal Muscle Activation Maps of Multi-Channel Semg Signals](10.1109/ICASSP40776.2020.9054227). An application of this work -- wearable wireless dry contact sEMG sensor system for controlling digital technologies -- received an honorable mention (ranked among top 15 projects in the world) at the IEEE Communication Society Student Competition 2019.
 
